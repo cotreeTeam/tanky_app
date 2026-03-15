@@ -1,4 +1,4 @@
-package com.example.tanky_app
+package com.tankyiq.app
 
 import io.flutter.embedding.android.FlutterActivity
 
